@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+    <head>
+        <meta charset"UTF-8">
+        <meta name="viewport" content="width=device-width", initial-scale=1.0>
+        <little>PlaceEnStory | حكايات أماكن القاهرة التاريخية</title>
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+        <div id="app">
+            <!--1. header of the project-->
+            <header>
+                <h1>PlaceEnStory</h1>
+                <p>استكشف تاريخ القاهرة عبر المكان والزمان</p>
+            </header>
+            <!-- 2.شريط العصور اللي هيتملي ديناميكيا من Eras Enum-->
+            <nav id="era-filter" class="filter-bar">
+                <!-- js هيضيف هنا أزرار العصور -->
+            </nav>
+            <main class="content-wrapper">
+                <!-- مكان عرض القصة نفسها-->
+                <section id="story-display" class="story-card">
+                    <div id="place-image-container" class="image-box">
+                        <img id="place-image" src="" alt="">
+                    </div>
+                    <div class="placeholder">إختر عصرًا أو مكانًا...
+                    </div>
+                </section>
+                <!--الخريطة بقى-->
+                <section id="map-container" class="map-view">
+                    <!--Leaflet library-->
+                    <div id="map"></div>
+                </section>
+            </main>
+            <!--5. أزرار التحكم في المسار - LL Nav-->
+            <footer class  ="navigation-controls">
+                <button id="prev-btn" disabled>الموقع اللي قبل كدا</button>
+                <button id="next-btn" disabled>الموقع اللي بعد كدا</button>
+            </footer>
+        </div>
+        <script type="module" src="js/app.js"></script>
+    </body>
+</html>
